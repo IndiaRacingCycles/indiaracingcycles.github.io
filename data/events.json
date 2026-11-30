@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_updated": "2026-11-24",
-    "note": "Updated 24 November 2026: added the 28 November Cycling Association of Maharashtra state-level road selection trial from a poster supplied to India Racing Cycles. The previous review moved the elapsed 21–22 November ASMITA West Zone and 22 November Mumbai Cycling Championship events to Past Events; no cancellation or postponement notice was found in the available event records. BRM, Audax, brevet and randonneuring listings remain excluded."
+    "last_updated": "2026-11-30",
+    "note": "Reviewed 30 November 2026: confirmed the 5th Ultimate Uttarakhand MTB Challenge, Deccan Cliffhanger Edition 13 and Maharashtra State-Level Road Selection Trial had passed their scheduled dates and found no cancellation or postponement notice. All three moved to Past Events. BRM, Audax, brevet and randonneuring listings remain excluded."
   },
   "events": [
     {
@@ -744,8 +744,8 @@
           "url": "https://himcycling.com/events"
         }
       ],
-      "status": "confirmed",
-      "verified_at": "2026-11-11",
+      "status": "completed",
+      "verified_at": "2026-11-30",
       "confidence": "organiser-announcement",
       "event_scope": "National",
       "calendar_category": "national"
@@ -870,8 +870,8 @@
           "url": "https://www.inspireindia.net.in/deccan-cliffhanger"
         }
       ],
-      "status": "confirmed",
-      "verified_at": "2026-11-11",
+      "status": "completed",
+      "verified_at": "2026-11-30",
       "confidence": "organiser-website"
     },
     {
@@ -1897,8 +1897,8 @@
       "source_url": "cam-state-selection-trial-2026.html",
       "source_name": "View event notice & poster",
       "source_links": [],
-      "status": "scheduled",
-      "verified_at": "2026-11-24",
+      "status": "completed",
+      "verified_at": "2026-11-30",
       "confidence": "user-supplied-poster"
     }
   ]
