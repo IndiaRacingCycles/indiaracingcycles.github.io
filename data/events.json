@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_updated": "2026-11-30",
-    "note": "Reviewed 30 November 2026: confirmed the 5th Ultimate Uttarakhand MTB Challenge, Deccan Cliffhanger Edition 13 and Maharashtra State-Level Road Selection Trial had passed their scheduled dates and found no cancellation or postponement notice. All three moved to Past Events. BRM, Audax, brevet and randonneuring listings remain excluded."
+    "last_updated": "2026-12-07",
+    "note": "Reviewed 7 December 2026: archived MTB Jaipur 2026 and The Great Raipur Velo 2026 after their scheduled final dates elapsed; official event pages were checked and no cancellation or postponement notice was found. BRM, Audax, brevet and randonneuring listings remain excluded. Entries with missing dates were left unchanged for manual verification."
   },
   "events": [
     {
@@ -899,7 +899,7 @@
           "url": "https://www.mtbjaipur.com/events/mtb-jaipur-2026"
         }
       ],
-      "status": "confirmed",
+      "status": "completed",
       "verified_at": "2026-11-11",
       "confidence": "organiser-website"
     },
@@ -963,7 +963,7 @@
           "url": "https://www.racesindia.com/races/the-great-raipur-velo/2026"
         }
       ],
-      "status": "confirmed",
+      "status": "completed",
       "verified_at": "2026-11-11",
       "confidence": "organiser-website"
     },
