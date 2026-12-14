@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_updated": "2026-12-07",
-    "note": "Reviewed 7 December 2026: archived MTB Jaipur 2026 and The Great Raipur Velo 2026 after their scheduled final dates elapsed; official event pages were checked and no cancellation or postponement notice was found. BRM, Audax, brevet and randonneuring listings remain excluded. Entries with missing dates were left unchanged for manual verification."
+    "last_updated": "2026-12-14",
+    "note": "Reviewed 14 December 2026: excluded Tour of the Nilgiris because it is a non-competitive multi-day cycling tour, outside the races-and-competitions scope. Marked D’MTB Darjeeling 2026 completed after its official race date of 11 December 2026. BRM, Audax, brevet and randonneuring exclusions remain in force."
   },
   "events": [
     {
@@ -904,38 +904,6 @@
       "confidence": "organiser-website"
     },
     {
-      "id": "tour-of-nilgiris-2026",
-      "title": "Tour of the Nilgiris – 17th Edition",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-12",
-      "location": "Mysuru, Karnataka through Karnataka, Kerala and Tamil Nadu, finishing in Ooty",
-      "state": "Karnataka / Kerala / Tamil Nadu",
-      "discipline": "Road",
-      "categories": [
-        "Multi-day Tour",
-        "Endurance",
-        "Road"
-      ],
-      "organiser": "Breakaway Sports / Tour of the Nilgiris",
-      "description": "Fully supported seven-day, 700+ km cycling tour. Pre-tour briefing and registration on 5 December; flag-off on 6 December; final riding day 12 December. This is a supported tour, not a mass-start road race.",
-      "registration_url": "https://www.tourofnilgiris.com/",
-      "source_url": "https://www.tourofnilgiris.com/adayintfn",
-      "source_name": "Tour of the Nilgiris – official schedule",
-      "source_links": [
-        {
-          "label": "Official event website",
-          "url": "https://www.tourofnilgiris.com/"
-        },
-        {
-          "label": "Official route and daily schedule",
-          "url": "https://www.tourofnilgiris.com/route"
-        }
-      ],
-      "status": "confirmed",
-      "verified_at": "2026-11-11",
-      "confidence": "organiser-website"
-    },
-    {
       "id": "great-raipur-velo-2026",
       "title": "The Great Raipur Velo 2026",
       "start_date": "2026-12-06",
@@ -991,7 +959,7 @@
           "url": "https://teastafest.com/participate/d-mtb"
         }
       ],
-      "status": "confirmed",
+      "status": "completed",
       "verified_at": "2026-11-11",
       "confidence": "organiser-website"
     },
